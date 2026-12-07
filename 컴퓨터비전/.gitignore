@@ -3,3 +3,8 @@ __pycache__/
 .ipynb_checkpoints/
 
 .spyder-cv/
+
+# 다운로드한 대용량 데이터와 모델
+/images.tar
+/cnn_for_stanford_dogs_60.keras
+/yolov3.weights

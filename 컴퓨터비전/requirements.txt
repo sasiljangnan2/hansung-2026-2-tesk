@@ -81,7 +81,7 @@ nest-asyncio2==1.7.2
 networkx==3.7
 numpy==2.5.3
 numpydoc==1.11.0
-opencv-python==5.0.0.93
+opencv-python==4.13.0.92
 packaging==26.3
 pandocfilters==1.5.1
 parso==0.8.7
