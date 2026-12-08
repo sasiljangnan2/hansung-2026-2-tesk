@@ -8,3 +8,4 @@ __pycache__/
 /images.tar
 /cnn_for_stanford_dogs_60.keras
 /yolov3.weights
+/yolov3-12.onnx
