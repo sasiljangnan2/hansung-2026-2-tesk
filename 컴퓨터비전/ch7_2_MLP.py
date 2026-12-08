@@ -6,7 +6,7 @@ Created on Mon Nov  6 20:41:46 2023
 """
 #region 기말 핵심 개념 (접어서 보기 가능)
 # [PPT] 7장 딥러닝 비전_1 7~18쪽; _2 13~35,40~49쪽. MNIST의 얕은 MLP.
-# [빠른 찾기] 순전파·XOR·활성함수·SGD/Adam·가중치 수. 상세 역전파는 ch7_5.py.
+# [빠른 찾기] 순전파·XOR·활성함수·SGD/Adam·가중치 수. 상세 역전파는 ch7_5_DMLP.py.
 # [현재 모델] 784→512(tanh)→10(softmax). 매개변수=785*512+513*10=407,050개.
 #
 # [핵심 개념] 기계학습: 데이터 수집 → 모델 선택 → 가중치 학습 → 새 데이터 추론/성능 평가.
@@ -91,7 +91,7 @@ print("SGD_Acuuracy", res[1]*100)
 from tensorflow.keras.optimizers import Adam
 # [현재 코드 주의] 위와 '같은 mlp 객체'를 다시 compile하여 이미 SGD로 학습한 가중치에서 Adam 학습을 이어간다.
 # 모델을 새로 만들거나 초기 가중치를 복원하지 않았으므로 두 옵티마이저의 공정한 초기조건 비교는 아니다.
-# 서로 다른 모델로 비교하는 예제는 ch7_4.py. compile을 다시 해도 모델 가중치가 자동 초기화되지 않는다.
+# 서로 다른 모델로 비교하는 예제는 ch7_4_최적화.py. compile을 다시 해도 모델 가중치가 자동 초기화되지 않는다.
 mlp.compile(loss="MSE", optimizer=Adam(learning_rate=0.001), metrics=["accuracy"]) #Learing environment configuration
 mlp.fit(x_train, y_train, batch_size=128, epochs=50, validation_data=(x_test, y_test), verbose=2)
 res=mlp.evaluate(x_test, y_test, verbose=0)

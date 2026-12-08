@@ -12,8 +12,8 @@ Created on Tue Nov 14 00:15:14 2023
 # [현재 구조/출력: valid Conv3, Pool2]
 # 28×28×1 →26×26×32 →24×24×32 →12×12×32 →10×10×64 →8×8×64 →4×4×64
 # → Flatten1024 → Dense512 → Dense10. 매개변수320+9248+18496+36928+524800+5130=594,922개.
-# ch8_2.py와 비슷하지만 흑백28×28입력이므로 입력 채널·Flatten길이·총 매개변수가 다르다.
-# [빠른 찾기] 특징 학습·end-to-end·Dropout·추론 준비. 실제 마우스 입력 추론은 ch8_4_keras.py.
+# ch8_2_CNN.py와 비슷하지만 흑백28×28입력이므로 입력 채널·Flatten길이·총 매개변수가 다르다.
+# [빠른 찾기] 특징 학습·end-to-end·Dropout·추론 준비. 실제 마우스 입력 추론은 ch8_4_손글씨.py.
 #
 # [핵심 개념] CNN은 지역 수용장(부분 연결)과 가중치 공유로 영상의 공간 구조를 활용하고 필터를 학습한다.
 # MLP로 flatten해도 픽셀 숫자 자체가 없어지지는 않지만 2D 이웃 관계를 구조적으로 이용하지 못한다.
@@ -101,7 +101,7 @@ cnn.add(Dense(units=10, activation="softmax"))
 cnn.compile(loss="categorical_crossentropy", optimizer=Adam(learning_rate=0.001), metrics=["accuracy"])
 cnn.fit(x_train, y_train, batch_size=128, epochs=100, validation_data=(x_test, y_test), verbose=2)
 
-# [학습과 추론] cnn_v2_mnist.keras에 학습한 모델을 저장. ch8_4_keras.py가 이 모델을 읽어 predict한다.
+# [학습과 추론] cnn_v2_mnist.keras에 학습한 모델을 저장. ch8_4_손글씨.py가 이 모델을 읽어 predict한다.
 # 저장 파일을 읽는 것과 이미지/레이블 데이터셋을 읽는 것은 다르다.
 cnn.save("cnn_v2_mnist.keras") #:Save trained CNN Model
 

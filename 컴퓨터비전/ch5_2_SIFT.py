@@ -6,7 +6,7 @@ Created on Sun Oct 22 21:29:04 2023
 """
 #region 기말 핵심 개념 (접어서 보기 가능)
 # [PPT] LOG_DOG 2~7쪽; 5장 지역특징_2 3~30,36~38쪽. 이 파일은 SIFT 검출·기술자 예제.
-# [빠른 찾기] LoG/DoG·옥타브·26이웃·36방향·128차원·KeyPoint. 매칭은 ch5_3.py, 기하 검증은 ch5_4.py.
+# [빠른 찾기] LoG/DoG·옥타브·26이웃·36방향·128차원·KeyPoint. 매칭은 ch5_3_FLANN.py, 기하 검증은 ch5_4_RANSAC.py.
 #
 # [핵심 개념] SIFT = Scale-Invariant Feature Transform: 크기·회전 변화에 강인한 지역 특징.
 # 검출(detector)은 특징의 위치·스케일을 찾고, 기술(descriptor)은 주변 패턴을 벡터로 나타낸다.

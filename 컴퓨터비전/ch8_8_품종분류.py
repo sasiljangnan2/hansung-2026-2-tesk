@@ -1,7 +1,7 @@
 #region 기말 핵심 개념 (접어서 보기 가능)
 # [PPT] 8장 컨볼루션 신경망_2 19~21쪽. 견종 인식 GUI: 저장한 모델을 읽고 새 사진에서 추론.
 # [실행 흐름] 모델+클래스목록 로드 → Qt 창/버튼 → 사진 읽기 →224배치 → predict120확률 →Top-5 표시.
-# [관련 예제] 학습은 ch8_7.py. 여기서 버튼을 눌러 predict해도 모델 가중치가 학습되는 것은 아니다.
+# [관련 예제] 학습은 ch8_7_DenseNet.py. 여기서 버튼을 눌러 predict해도 모델 가중치가 학습되는 것은 아니다.
 #
 # [핵심 개념] 전이 학습: 다른 데이터로 학습한 가중치를 목표 과업에 재사용해 데이터·학습 비용을 줄인다.
 # 1) 그대로 분류: 사전 학습 모델의 기존 클래스/헤드 그대로 추론. 추가 학습 없음.
@@ -26,7 +26,7 @@ import sys
 from PyQt5.QtWidgets import *
 
 #%% Load model and class name
-# [현재 코드 주의] 이 파일은 cnn_for_stanford_dogs.keras를 읽고 ch8_7.py는 ..._26.keras를 저장한다.
+# [현재 코드 주의] 이 파일은 cnn_for_stanford_dogs.keras를 읽고 ch8_7_DenseNet.py는 ..._26.keras를 저장한다.
 # 이름이 다르므로 실제로 어떤 학습 모델을 읽는지 확인해야 한다. 주석 작업에서는 파일 이름을 바꾸지 않았다.
 cnn=tf.keras.models.load_model('cnn_for_stanford_dogs.keras')	# 모델 읽기
 # [출력 대응] dog_species[i]는 모델의i번째 출력 노드에 대응해야 한다. 이름 목록을 새로 정렬하면 안 된다.

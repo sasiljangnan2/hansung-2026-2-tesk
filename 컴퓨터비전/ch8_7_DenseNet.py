@@ -79,7 +79,7 @@ base_model=DenseNet121(weights="imagenet", include_top=False, input_shape=(224, 
 cnn=Sequential()
 # [전처리] 이 구현은 모델 안에1/255를 포함한다. 추론 때 모델 밖에서 또 /255하면 이중 정규화가 된다.
 # DenseNet 권장 preprocess_input과 단순1/255는 같지 않다. 사전 학습 당시의 전처리 규약도 확인한다.
-# 디렉터리 로더는 기본RGB이므로 ch8_8.py의 OpenCV BGR 입력과 순서를 맞추는 것이 원칙이다.
+# 디렉터리 로더는 기본RGB이므로 ch8_8_품종분류.py의 OpenCV BGR 입력과 순서를 맞추는 것이 원칙이다.
 cnn.add(Rescaling(1./255.))
 cnn.add(base_model)
 cnn.add(Flatten())

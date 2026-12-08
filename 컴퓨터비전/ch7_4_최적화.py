@@ -93,7 +93,7 @@ print("===============================")
 print("SGD_Acuuracy", mlp_sgd.evaluate(x_test, y_test, verbose=0)[1]*100)
 
 #%% Adam
-# [현재 코드] 새 모델을 생성하므로 ch7_2.py의 연속 학습과 다르다. 초기 가중치는 따로 무작위 설정된다.
+# [현재 코드] 새 모델을 생성하므로 ch7_2_MLP.py의 연속 학습과 다르다. 초기 가중치는 따로 무작위 설정된다.
 # 엄밀한 비교는 같은 초기 가중치/동일 분할/반복 실험 등을 맞춘다. 이 주석은 비교 해석을 위한 설명이다.
 mlp_adam=Sequential()
 mlp_adam.add(Input(shape=(784,))) #Keras 3.0에서 Input을 사용해서 모델의 구조를 명확하게 함.

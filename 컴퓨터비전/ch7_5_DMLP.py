@@ -112,7 +112,7 @@ hist=dmlp.fit(x_train, y_train, batch_size=128, epochs=50,
 print("Acuuracy", dmlp.evaluate(x_test, y_test, verbose=0)[1]*100)
 
 # [학습과 추론] 저장은 학습한 구조·가중치 등을 파일로 보관. load_model한 뒤 predict만 하면 새 학습은 하지 않는다.
-# ch7_7.py가 읽는 파일 이름은 dmlp_trained_26.keras이므로 실제 저장 파일 이름과 맞는지 따로 확인한다.
+# ch7_7_손글씨.py가 읽는 파일 이름은 dmlp_trained_26.keras이므로 실제 저장 파일 이름과 맞는지 따로 확인한다.
 dmlp.save("dmlp_trained.keras")
 
 #%% Accuracy

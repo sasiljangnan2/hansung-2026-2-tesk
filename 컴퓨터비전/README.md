@@ -15,7 +15,7 @@
 
 파일 선택 메뉴를 사용하려면 `run.py`를 열고 실행하세요. 새 `.py` 파일도 메뉴에 자동으로 표시됩니다.
 
-7장 예제(`ch7_2.py`, `ch7_4.py`)는 같은 가상환경의 TensorFlow를 사용합니다. `ch7_2.py`의 첫 SGD 학습은 중간 출력 없이 진행됩니다.
+7장 예제(`ch7_2_MLP.py`, `ch7_4_최적화.py`)는 같은 가상환경의 TensorFlow를 사용합니다. `ch7_2_MLP.py`의 첫 SGD 학습은 중간 출력 없이 진행됩니다.
 
 ## 예제 파일 이름과 순서
 
@@ -34,7 +34,7 @@
 | `ch3_1_soccer.py` | [ch3_1_HSV.py](ch3_1_HSV.py) |
 | `ch3_2_detect.py` | [ch3_2_풍선.py](ch3_2_풍선.py) |
 | `ch3_3.py` | [ch3_3_이진화.py](ch3_3_이진화.py) |
-| `ch3_4.py` | [ch3_4_모폴로지.py](ch3_4_모폴로지.py) |
+| `ch3_4.py` | [ch3_4_모폴로지실습.py](ch3_4_모폴로지실습.py) |
 | `ch3_5.py` | [ch3_5_감마.py](ch3_5_감마.py) |
 | `ch3_6.py` | [ch3_6_히스토그램.py](ch3_6_히스토그램.py) |
 | `ch3_7.py` | [ch3_7_필터.py](ch3_7_필터.py) |
@@ -56,7 +56,25 @@
 | `ch4_watershed.py` | [ch4_워터셰드.py](ch4_워터셰드.py) |
 | `ch4_watershed_hand.py` | [ch4_손워터셰드.py](ch4_손워터셰드.py) |
 | `ch5_1.py` | [ch5_1_해리스직접.py](ch5_1_해리스직접.py) |
-| `ch5_2.py` | [ch5_2_해리스함수.py](ch5_2_해리스함수.py) |
+| `ch5_2.py` | [ch5_2_SIFT.py](ch5_2_SIFT.py) |
+| `ch5_3.py` | [ch5_3_FLANN.py](ch5_3_FLANN.py) |
+| `ch5_4.py` | [ch5_4_RANSAC.py](ch5_4_RANSAC.py) |
+| `ch7_2.py` | [ch7_2_MLP.py](ch7_2_MLP.py) |
+| `ch7_4.py` | [ch7_4_최적화.py](ch7_4_최적화.py) |
+| `ch7_5.py` | [ch7_5_DMLP.py](ch7_5_DMLP.py) |
+| `ch7_7.py` | [ch7_7_손글씨.py](ch7_7_손글씨.py) |
+| `ch8_1.py` | [ch8_1_LeNet.py](ch8_1_LeNet.py) |
+| `ch8_2.py` | [ch8_2_CNN.py](ch8_2_CNN.py) |
+| `ch8_3.py` | [ch8_3_Dropout.py](ch8_3_Dropout.py) |
+| `ch8_4_keras.py` | [ch8_4_손글씨.py](ch8_4_손글씨.py) |
+| `ch8_5.py` | [ch8_5_증강.py](ch8_5_증강.py) |
+| `ch8_6.py` | [ch8_6_ResNet.py](ch8_6_ResNet.py) |
+| `ch8_7.py` | [ch8_7_DenseNet.py](ch8_7_DenseNet.py) |
+| `ch8_8.py` | [ch8_8_품종분류.py](ch8_8_품종분류.py) |
+| `ch9_1_confidence_scores.py` | [ch9_1_신뢰도.py](ch9_1_신뢰도.py) |
+| `ch9_2_ch9_3.py` | [ch9_2_ch9_3_YOLO영상.py](ch9_2_ch9_3_YOLO영상.py) |
+| `ch9_1_opencv_ver5_0.py` | [ch9_1_ONNX.py](ch9_1_ONNX.py) |
+| `ch9_2_ch9_3_opencv5_0.py` | [ch9_2_ch9_3_ONNX영상.py](ch9_2_ch9_3_ONNX영상.py) |
 
 `run.py`는 예제 선택 메뉴이므로 이름을 유지합니다. 변경한 파일명도 메뉴에 자동으로 표시됩니다.
 
